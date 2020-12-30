@@ -1,4 +1,4 @@
-# Why Adult Webcam Streaming Is Trending Right Now!
+
 
 There are many ways for men and women to watch porn. They can stream from free sites, pay for a subscription at websites that offer niche porn scenarios, and then there is webcam porn. The latter of these options is currently trending online, with more people switching from watching action porn vids to the more intimate experience provided by web cam porn.
 
