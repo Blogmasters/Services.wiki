@@ -25,7 +25,7 @@ Les fichiers de podcast français peuvent désormais être téléchargés et lus
 - Ordinateur personnel que vous avez chez vous ou au travail
 - Ou tout autre appareil pouvant lire des fichiers mp3
 
-Après avoir suivi la série d'étapes mentionnées ci-dessus, vous êtes maintenant prêt à commencer votre cours de français et à apprendre à parler la langue plus tôt que vous ne le pensez.[https://maboite.com/](https://maboite.com/)
+Après avoir suivi la série d'étapes mentionnées ci-dessus, vous êtes maintenant prêt à commencer votre cours de français et à apprendre à parler la langue plus tôt que vous ne le pensez. [https://maboite.com/](https://maboite.com/)
 
 Bon apprentissage 
 
