@@ -1,3 +1,5 @@
+# Perth Has the Highest Number of Stretch Hummers
+
 During this recession Perth in Western Australia seems oblivious to the plight of the rest of the world. Whilst belts are tightened and supermarket own brands have become fashionable in even the most upwardly mobile households in New York London and Gdansk, Perth is enjoying more luxuries than investment bankers in London can only dream of.
 
 Jet Ski sales have been good, luxury car sales have been good and perhaps the biggest indicator of the Perth disposable income scenario is the number of Hummer stretch limousines has grown from 3 to 12 in the last 18 months.
