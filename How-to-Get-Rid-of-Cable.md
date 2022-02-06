@@ -4,6 +4,8 @@ How much do you pay for cable every month? If you're like most people, the answe
 
 But what if I told you that there was a way **[how to get rid of cable](https://getridofcable.net/)** and still watch all your favorite shows? Believe it or not, it's true! I'm going to show you how to cut the cord and save money.
 
+![How to get rid of cable](https://unsplash.com/photos/Fhwg7BrGUpk)
+
 ## Switch To Streaming Services
 
 You need to figure out how you're going to watch TV without paying for cable. The easiest way is by subscribing to a streaming service like Netflix or Amazon Prime Video.  These services offer thousands of movies and TV episodes, so there's always something to watch. 
