@@ -1,6 +1,8 @@
-**# How do I Improve Users' Sport Betting Experiences on a Mobile Betting App?**
+# How do I Improve Users' Sport Betting Experiences on a Mobile Betting App?
 
 Mobile betting is becoming increasingly popular. Market experts think that mobile betting will flourish in Korea over the next several years. However, with respect to the creation of mobile applications, many betting operators do not factor in user experience to the extent they should. If you want to operate a profitable sport betting mobile app, you must put a lot of work into more than just the code that gets the app running. Flawless sport betting experiences are non-negotiable. 
+
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/README.md)
 
 Five characteristics of a mobile sports betting app that delivers top-notch sport betting experiences -
 
