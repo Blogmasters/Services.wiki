@@ -2,7 +2,7 @@
 
 The competition for a weed lover’s attention and wallet has meant that online weed delivery businesses are creating very interesting and comprehensive menus of weed merchandize. 
 
-![](https://github.com/Blogmasters/Services/commit/c76e66980d160aa9e2b034f76c546473cb3ddf97)
+![](https://github.com/Blogmasters/Services/commit/15d06660a27467d455f090fdcca0e7260ed786dc)
 
 The [Grassdoor edibles, vapes, CBD, cannabis flower delivery menu](https://grassdoor.com/) has more than 650 products to choose from. 
 To get the best out of your experience with weed, you need to make sensible purchase decisions that give you value for money and safe enjoyment. You can do this effectively by knowing what to look for in a digital weed menu.
