@@ -5,6 +5,7 @@ The competition for a weed lover’s attention and wallet has meant that online 
 The [Grassdoor edibles, vapes, CBD, cannabis flower delivery menu](https://grassdoor.com/) has more than 650 products to choose from. 
 To get the best out of your experience with weed, you need to make sensible purchase decisions that give you value for money and safe enjoyment. You can do this effectively by knowing what to look for in a digital weed menu.
 
+
 Digital cannabis menus segregate products by type – edibles, shatters, budders, badders, concentrates, flowers, vape refills, and the paraphernalia to enjoy weed in these forms. 
 If you have any favored brands, you can easily filter products by brand. Cost is another attribute.
 
