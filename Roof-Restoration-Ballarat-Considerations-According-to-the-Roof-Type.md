@@ -6,4 +6,7 @@ You must hire a roofer with the skill and expertise for [roof restoration Ballar
 
 Metal or Colorbond roofs too can be restored with success as long as the surface has not rusted extensively. The job is accomplished through high-pressure cleaning; this is followed by one coat of primer and two coats of paint. The original fixings can be replaced with newer ones with neoprene seals. 
 
-Terracotta tile roof restoration is a more involved job because of the nature of the material used. Terracotta tiles begin to fret after four decades and at this point a replacement is a better option. If the
+Terracotta tile roof restoration is a more involved job because of the nature of the material used. Terracotta tiles begin to fret after four decades and at this point a replacement is a better option. 
+
+If the tiles have maintained integrity, then pressure cleaning to remove moss and repointing the capped tiles will restore terracotta roofs. 
+Asbestos roof restorations cost more because the job requires a specialist roofing contractor to remove the asbestos roof; the roof is then covered with a new sheeting that could be asbestos or metal. 
