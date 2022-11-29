@@ -1,0 +1,9 @@
+# Do Small Business Insurance Videos on Social Media Deliver Results?
+
+[Small business insurance videos](https://smallbusinessinsurance.net/) on your website or on social media deliver results; they drive traffic to the money page on your website. Videos are popular and are easily accessed via apps. Your audience can watch videos any time, anywhere, save and share them, and even share feedback. Basically, SMB insurance videos offer many positives for any website selling or promoting this form of insurance. 
+
+![small business insurance videos](https://github.com/Blogmasters/Services/blob/master/wiki_images/gordon-cowie-ocE8laTJ5Kw-unsplash.jpg)
+
+SMBs are an integral part of any country’s formal economy. The niche includes couriers, restaurants, doctors, electricians, financial planners, roofing contractors, and so many more. Each business type faces certain specific types of risks. The owners or practitioners invariably have questions; they seek answers and information. If small business insurance is your area of expertise, then posting informative and fun videos on this topic is a powerful way to build a community and then get them enthused about your product or service. 
+
+If you can get your small business insurance video to appear on the SERPs for video searches, you are assured of a steady stream of organic traffic. Videos complement content and are guaranteed to liven up your website. If a picture is worth a thousand words, then a well-made video can save you a lot of effort in generating textual content. Short videos are quick to make and easy to upload, and they resonate with the target audience.
