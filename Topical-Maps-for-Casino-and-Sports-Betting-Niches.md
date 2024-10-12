@@ -64,6 +64,8 @@ Testimonials
 
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legiit%204.png)
 
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/391591906_1955822578151314_536812476872069864_n.jpg)
+
 
 Let's Play to Win
 Imagine your content strategy as a game of poker. You could go in blind, hoping for the best, or you could come armed with a winning hand. Our topical maps are your royal flush. They stack the deck in your favor, ensuring that every piece of content you create hits the jackpot.
