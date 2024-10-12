@@ -48,6 +48,7 @@ Sports Niche
 A sports analytics website that used our topical map experienced a 40% boost in page views and a 20% increase in social media followers. By producing in-depth analyses of upcoming matches, player performance reviews, and interactive content like quizzes and polls, they created a loyal community of sports enthusiasts who regularly return to their site for insights and updates. Their content also began to be referenced by other sports media, further establishing their authority in the niche.
 Testimonials
 
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legii)
 ![topical map](https://github.com/Blogmasters/Services/blob/master/wiki_images/topical%20maps.jpg)
 
 ![](https://github.com/Blogmasters/Services/blob/master/wiki_images/test1.jpg)
@@ -77,7 +78,7 @@ Testimonials
 
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legii)
 
-![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legii)
+
 
 
 Let's Play to Win
