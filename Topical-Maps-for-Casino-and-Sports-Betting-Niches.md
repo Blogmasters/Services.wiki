@@ -77,6 +77,8 @@ Testimonials
 
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legii)
 
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legii)
+
 
 Let's Play to Win
 Imagine your content strategy as a game of poker. You could go in blind, hoping for the best, or you could come armed with a winning hand. Our topical maps are your royal flush. They stack the deck in your favor, ensuring that every piece of content you create hits the jackpot.
