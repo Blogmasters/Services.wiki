@@ -62,6 +62,7 @@ Testimonials
 
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legiit%202.png)
 
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/legiit%204.png)
 
 
 Let's Play to Win
