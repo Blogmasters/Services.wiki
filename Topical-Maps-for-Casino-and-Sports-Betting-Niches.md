@@ -85,3 +85,10 @@ Let's Play to Win
 Imagine your content strategy as a game of poker. You could go in blind, hoping for the best, or you could come armed with a winning hand. Our topical maps are your royal flush. They stack the deck in your favor, ensuring that every piece of content you create hits the jackpot.
 And for you sports fans out there, think of our topical maps as your playbook. You wouldn't send your team onto the field without a game plan, right? We provide the strategy, you make the plays, and together, we score the touchdown.
 
+But Should You Believe Me?
+
+Well it’s a question that pops up often in the SEO world. After all, there’s thousands of vendors here and not everyone is honest. There are sharks, desperate people, and frankly, people that don’t know anything about SEO.
+
+All I can say to you this, is that I’m here to stay. All my reviews are real and you can find me on Facebook to verify everything I say here is real too.
+
+In fact, I was recently featured alongside Legiit's owner and CEO himself, on a live webinar.
