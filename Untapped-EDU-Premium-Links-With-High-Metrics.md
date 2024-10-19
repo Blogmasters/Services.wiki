@@ -36,3 +36,14 @@ Ready to Scale Your SEO Strategy?
 Don’t settle for mediocrity in the world of search engine rankings. With our Untapped EDU Premium Links, your site will rise above the competition and establish the credibility it needs to thrive.
 
 Get Started Today—Secure Your Exclusive EDU Backlinks and watch your rankings soar!
+
+
+I’m  Freddy Edmonds, a British SEO, based in Thailand.
+
+I’ve lived and travelled all over the world doing link building for SEOs and online business peeps just like you.
+
+That’s me below at the Chiang Mai SEO conference in 2018.
+
+![](https://raw.githubusercontent.com/Blogmasters/Services/refs/heads/master/Wiki_images/1599fc14-d9c8-4de2-9a6b-2fefb35f6430.jfif)
+
+![](https://raw.githubusercontent.com/Blogmasters/Services/refs/heads/master/Wiki_images/904bf873-a304-42eb-8d32-ee0915c74f63.jfif)
