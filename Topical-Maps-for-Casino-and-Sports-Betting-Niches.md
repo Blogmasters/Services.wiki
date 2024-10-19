@@ -92,3 +92,25 @@ Well it’s a question that pops up often in the SEO world. After all, there’s
 All I can say to you this, is that I’m here to stay. All my reviews are real and you can find me on Facebook to verify everything I say here is real too.
 
 In fact, I was recently featured alongside Legiit's owner and CEO himself, on a live webinar.
+
+
+Here’s What You Should Do Next….
+
+Click the Order Button and Let’s Get Your Site Ranked and Grow Your Buiness ….
+
+ 
+
+I’m super-stoked to get started for you, and if you got this far down the page, then I know you’re ready. Hit that order button and let’s get this crackin’
+
+ 
+
+RFE- The Keyword King @ Legiit.com
+
+ 
+
+P.S. It takes 2 minutes to order and i'll handle the rest
+
+
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/Screenshot%202024-10-19%20110219.jpg)
+
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/Screenshot%202024-10-19%20110334.jpg)
