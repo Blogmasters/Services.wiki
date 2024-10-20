@@ -186,3 +186,11 @@ P.S. It takes 2 minutes to order and i'll handle the rest
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/Screenshot%202024-10-19%20110219.jpg)
 
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/Screenshot%202024-10-19%20110334.jpg)
+
+So Who am I?
+
+I’m  Freddy Edmonds, a British SEO, based in Thailand.
+
+I’ve lived and travelled all over the world doing link building for SEOs and online business peeps just like you.
+
+That’s me below at the Chiang Mai SEO conference in 2018.
