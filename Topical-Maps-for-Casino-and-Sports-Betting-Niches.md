@@ -1,6 +1,10 @@
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/topical%20test.png)
+
 Topical Authority Mapping  
 
 Unlock the Power of Precision Content Strategy
+
+
 
 Are you ready to navigate the competitive landscape of your industry?
 
