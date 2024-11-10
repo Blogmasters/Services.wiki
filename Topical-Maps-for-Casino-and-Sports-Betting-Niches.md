@@ -1,3 +1,6 @@
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/Screenshot%202024-11-10%20111306.jpg)
+
+![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/Screenshot%202024-11-10%20111450.jpg)
 ![](https://github.com/Blogmasters/Services/blob/master/Wiki_images/topical%20test.png)
 
 Topical Authority Mapping  
