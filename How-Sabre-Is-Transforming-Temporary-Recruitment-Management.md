@@ -26,7 +26,7 @@ Another strength of Sabre is its mobile-friendly design. Recruiters, managers, a
 
 ## Sector-Specific Solutions That Add Value
 
-One of the reasons Sabre stands out is its sector-driven focus. It is not a one-size-fits-all platform. Instead, it offers tailored solutions that align with specific industry demands.
+One of the reasons [Sabre](https://sabrems.com/) stands out is its sector-driven focus. It is not a one-size-fits-all platform. Instead, it offers tailored solutions that align with specific industry demands.
 
 For instance, Sabre Agri is purpose built for agricultural and seasonal workforce management where rapid onboarding and shift flexibility are critical. Meanwhile, Sabre’s Training Module supports companies that deliver certifications or workforce training, managing enrolments, results, and renewals in one place.
 
