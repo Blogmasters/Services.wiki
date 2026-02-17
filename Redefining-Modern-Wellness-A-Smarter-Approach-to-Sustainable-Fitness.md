@@ -24,7 +24,7 @@ Accountability also plays a crucial role. Whether through a supportive community
 
 ## A Refined Approach to Lasting Results
 
-For those seeking practical advice, evidence based insights, and realistic strategies, resources like [Fitness Refined](https://fitnessrefined.com/) offer valuable direction. By breaking down complex topics into actionable steps, platforms like this simplify the path toward stronger health and improved performance.
+For those seeking practical advice, evidence based insights, and realistic strategies, resources like [Fitness Refined](https://fitnessrefined.co/) offer valuable direction. By breaking down complex topics into actionable steps, platforms like this simplify the path toward stronger health and improved performance.
 
 Ultimately, fitness should enhance your life rather than control it. The goal is to build strength that supports daily movement, endurance that fuels ambition, and confidence that carries into every area of life. Sustainable progress comes from patience, discipline, and informed decisions.
 
